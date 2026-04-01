@@ -1,0 +1,268 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #003366;
+    color: white;
+    padding: 15px 20px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+}
+
+/* NAV */
+nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    background: url("images/ship.jpg") no-repeat center;
+    background-size: cover;
+    height: 400px;
+    color: blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.btn {
+    background: orange;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+/* ABOUT */
+.about {
+    padding: 40px 20px;
+}
+
+.about-content {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* SERVICES (HOME) */
+.services {
+    background: #f4f4f4;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.service-box {
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 250px;
+}
+
+/* SERVICES PAGE */
+.services-section {
+    padding: 50px 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.services-sub {
+    color: gray;
+    margin-bottom: 40px;
+}
+
+/* GRID */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.service-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.service-card h3 {
+    margin: 15px 0 10px;
+    color: #003366;
+}
+
+.service-card p {
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+/* CONTACT */
+.contact-section {
+    padding: 50px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.contact-sub {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    background: #003366;
+    color: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* INPUT */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* FLOAT LABEL */
+.input-group label {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: gray;
+    transition: 0.3s;
+    background: white;
+    padding: 0 5px;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+    top: -10px;
+    font-size: 12px;
+    color: #003366;
+}
+
+/* BUTTON */
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.contact-form button:hover {
+    background: #0055aa;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 300px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
